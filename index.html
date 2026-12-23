@@ -384,7 +384,7 @@
               <div class="tagline">Embedded firmware enthusiast</div>
               <div class="tagline" style="opacity:.7;margin-top:1px;">UBC BASc Electrical Engineering · Expected 2028</div>
                             <!-- Option C: terminal log -->
-<div class="termlog" aria-label="Current status"><span class="tl-line"><span class="tl-p">&gt;</span><span class="tl-k">RECENT</span>Research intern <span class="tl-at">@</span> <a href="https://www.lzh.de/en" target="_blank" rel="noopener">Laser Zentrum Hannover e.V.</a> · Hannover, DE</span><span class="tl-line"><span class="tl-p">&gt;</span><span class="tl-k">BUILT</span><span class="tl-hi">Moonrise</span> — ground-station comms for a lunar 3D printing payload</span><span class="tl-sep"></span><span class="tl-line"><span class="tl-p">&gt;</span><span class="tl-k">DEPLOYED</span><span class="tl-bar">[████████████████████]</span>  <span class="tl-hi">COMPLETED</span></span><span class="tl-sep"></span><span class="tl-line"><span class="tl-p">&gt;</span><span class="tl-k">NEXT</span>looking for a 4 or 8 month co-op · available from January 2027</span></div>              <div class="links">
+<div class="termlog" aria-label="Current status"><span class="tl-line"><span class="tl-p">&gt;</span><span class="tl-k">RECENT</span>Research intern <span class="tl-at">@</span> <a href="https://www.lzh.de/en" target="_blank" rel="noopener">Laser Zentrum Hannover e.V.</a> · Hannover, DE</span><span class="tl-line"><span class="tl-p">&gt;</span><span class="tl-k">BUILT</span><span class="tl-hi">Moonrise</span> — ground-station comms for a lunar 3D printing payload</span><span class="tl-sep"></span><span class="tl-line"><span class="tl-p">&gt;</span><span class="tl-k">DEPLOYED</span><span class="tl-bar">[████████████████████]</span>  <span class="tl-hi">COMPLETED</span></span><span class="tl-sep"></span><span class="tl-line"><span class="tl-p">&gt;</span><span class="tl-k">NEXT</span>looking for a 4 or 8 month co-op · available from January or April 2027</span></div>              <div class="links">
                 <a class="pri" href="resume.pdf" target="_blank" rel="noopener">Resume.pdf ↗</a>
                 <a href="mailto:monilarora2003@gmail.com">Email</a>
                 <!-- <a href="https://github.com/plundis" target="_blank" rel="noopener">github</a> -->
@@ -421,8 +421,8 @@
           <div class="exp static">
             <div class="exp-top"><h3>UBC Orbit — AOCS Hardware &amp; Test Engineering Member</h3><span class="when">Sep 2026 – Present</span></div>
             <div class="role">ALEASAT CubeSat · Vancouver, Canada</div>
-            <p>Students at UBC Orbit are building ALEASAT, UBC's first CubeSat. It's an Earth-observation satellite that lets radio amateurs request and receive disaster-relief imagery. I'm on the team that keeps it pointed the right way, building the bridge that lets our flight software run on the real processor against a simulated satellite.</p>
-            <div class="chips"><span class="chip">HIL Testing</span><span class="chip">AOCS</span><span class="chip">CubeSat</span></div>
+            <p>Students at UBC Orbit are building ALEASAT, UBC's first CubeSat. It's an Earth-observation satellite that lets radio amateurs request and receive disaster-relief imagery. I'm on the team that keeps it pointed the right way, building the bridge that lets our flight software run on the real processor against a simulated satellite. Right now that means a dedicated UART link between the flight computer and the simulation PC, switched off by a build flag so none of it reaches flight builds. It passed its first loopback test on the board in December.</p>
+            <div class="chips"><span class="chip">HIL Testing</span><span class="chip">UART</span><span class="chip">AOCS</span><span class="chip">CubeSat</span></div>
           </div>
         </div>
 
@@ -1735,7 +1735,7 @@ FSM1_state1_done:
     //['READING',   'tinker tailor soldier spy'],
     //['PLAYING',   'elden ring NG+'],
     ['WATCHING',  'real madrid vs whoever, noon PT'],
-    ['BUILDING',  'a sim-to-processor HIL bridge for UBC Orbit'],
+    ['BUILDING',  'a UART link for UBC Orbit\u2019s HIL bridge'],
   ];
   const tkK = document.getElementById('tk-k');
   const tkV = document.getElementById('tk-v');
