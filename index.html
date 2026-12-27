@@ -315,6 +315,20 @@
   .termlog .tl-bar{color:var(--phos);letter-spacing:0;}
   .termlog .tl-dim{color:var(--phos-dim);font-size:10px;letter-spacing:.02em;display:block;padding-left:calc(11ch + 25px);margin-top:3px;}
   .termlog .tl-sep{display:block;height:0;margin:0;border-top:4px solid rgba(124,245,138,.1);}
+
+  /* phone fixes: keep everything inside the screen width (desktop untouched) */
+  @media(max-width:900px){
+    .shell{grid-template-columns:minmax(0,1fr);}
+    .main>*,.content,.content-body,.hero-body{min-width:0;}
+    .tb-title small{display:block;margin:2px 0 0;}
+    .termlog{white-space:normal;font-size:11px;line-height:1.65;}
+    .termlog .tl-line{padding-left:calc(10ch + 12px);text-indent:calc(-10ch - 12px);margin:2px 0;}
+    .termlog .tl-k{width:9ch;margin-right:6px;text-indent:0;}
+    .termlog .tl-bar{white-space:nowrap;}
+    .statusbar>span{display:none;}
+    .statusbar .right{display:flex;margin-left:0;width:100%;justify-content:space-between;gap:10px;}
+    .ticker{min-width:0;flex:1;}
+  }
 </style>
 </head>
 <body class="has-shell">
